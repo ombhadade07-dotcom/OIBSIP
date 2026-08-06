@@ -4,65 +4,77 @@ A Machine Learning project that classifies Iris flowers into three species using
 
 ## 📌 Project Overview
 
+This project was completed as part of my **Data Science Internship at Oasis Infobyte**.
+
 The goal of this project is to build a classification model that predicts the species of an Iris flower based on its sepal and petal measurements.
 
 The three species are:
-- Iris Setosa
-- Iris Versicolor
-- Iris Virginica
+
+* Iris Setosa
+* Iris Versicolor
+* Iris Virginica
 
 ## 📂 Dataset
 
-- Dataset: Iris Dataset
-- Total Samples: 150
-- Features:
-  - Sepal Length
-  - Sepal Width
-  - Petal Length
-  - Petal Width
-- Target:
-  - Species
+* Dataset: Iris Dataset
+* Total Samples: 150
+
+### Features
+
+* Sepal Length
+* Sepal Width
+* Petal Length
+* Petal Width
+
+### Target Variable
+
+* Species
 
 ## 🛠️ Technologies Used
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
+* Python
+* NumPy
+* Pandas
+* Matplotlib
+* Seaborn
+* Scikit-learn
+* Jupyter Notebook
 
 ## 📊 Exploratory Data Analysis
 
 The project includes:
-- Dataset overview
-- Summary statistics
-- Missing value check
-- Pair Plot
-- Correlation Heatmap
-- Feature Importance
+
+* Dataset overview
+* Summary statistics
+* Missing value analysis
+* Pair Plot visualization
+* Correlation Heatmap
+* Feature Importance Analysis
 
 ## 🤖 Machine Learning Model
 
-Model Used:
-- Decision Tree Classifier
+### Model Used:
 
-Workflow:
+* Decision Tree Classifier
+
+### Workflow:
+
 1. Load Dataset
 2. Data Preprocessing
-3. Train-Test Split
-4. Model Training
-5. Model Prediction
-6. Model Evaluation
-7. Feature Importance Analysis
+3. Exploratory Data Analysis
+4. Train-Test Split
+5. Model Training
+6. Prediction
+7. Model Evaluation
+8. Feature Importance Analysis
 
 ## 📈 Model Evaluation
 
-The model is evaluated using:
-- Accuracy Score
-- Classification Report
-- Confusion Matrix
+The model performance is evaluated using:
+
+* Accuracy Score
+* Classification Report
+* Confusion Matrix
 
 ## 📷 Project Screenshots
 
@@ -88,37 +100,54 @@ The model is evaluated using:
 
 ## 🚀 How to Run
 
-1. Clone the repository
-
-```bash
-git clone https://github.com/ombhadade07-dotcom/Iris-Flower-Classification.git
-```
-
-2. Install dependencies
+### Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Open the notebook
+### Open Notebook
 
 ```bash
 jupyter notebook iris_flower_classification.ipynb
 ```
 
+Run all cells to train the model and generate predictions.
+
 ## 📄 Project Structure
 
 ```
-Iris-Flower-Classification/
+Iris_Flower_Classification/
 │
-├── iris_flower_classification.ipynb
+├── notebook/
+│   └── iris_flower_classification.ipynb
+│
+├── screenshots/
+│   ├── dataset_preview.png
+│   ├── pair_plot.png
+│   ├── correlation_heatmap.png
+│   ├── confusion_matrix.png
+│   └── feature_importance.png
+│
 ├── requirements.txt
-├── README.md
-└── screenshots/
+└── README.md
 ```
+
+## ✅ Project Status
+
+Completed:
+
+✔ Data Preprocessing
+✔ Exploratory Data Analysis
+✔ Model Training
+✔ Model Evaluation
+✔ Feature Importance Analysis
 
 ## 👨‍💻 Author
 
 **Om Bhadade**
 
-GitHub: https://github.com/ombhadade07-dotcom
+Data Science Intern – Oasis Infobyte
+
+GitHub:
+https://github.com/ombhadade07-dotcom
